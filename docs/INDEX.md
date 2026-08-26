@@ -1,0 +1,27 @@
+# Zorvi Creative Studio MD Pack
+
+- `CLAUDE.md`
+- `README.md`
+- `PRD.md`
+- `ARCHITECTURE.md`
+- `REPO_AUDIT.md`
+- `TECH_STACK.md`
+- `DESIGN_SCHEMA.md`
+- `AI_PIPELINE.md`
+- `AI_PROMPTS.md`
+- `LAYOUT_ENGINE.md`
+- `BRAND_ENGINE.md`
+- `CANVAS_EDITOR.md`
+- `ASSET_PIPELINE.md`
+- `RENDER_EXPORT.md`
+- `API_SPEC.md`
+- `DATA_MODEL.md`
+- `VALIDATION.md`
+- `SECURITY.md`
+- `TESTING.md`
+- `OBSERVABILITY.md`
+- `IMPLEMENTATION_PLAN.md`
+- `ACCEPTANCE_CRITERIA.md`
+- `DECISIONS.md`
+- `DEVELOPMENT_RULES.md`
+- `PROMPT_VERSIONING.md`
