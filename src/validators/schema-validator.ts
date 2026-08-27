@@ -122,7 +122,7 @@ function validateCrossFieldConstraints(doc: DesignDocument): ValidationResult {
 
   // Validate brand fonts are used
   const approvedFontFamilies = new Set(
-    doc.brandSnapshot.fonts.flatMap((f) => f.variants)
+    doc.brandSnapshot.fonts.map((f) => f.family)
   );
 
   for (const element of doc.elements) {
@@ -241,3 +241,8 @@ function validateUniqueIds(doc: DesignDocument): ValidationResult {
 export function isValidSchema(document: unknown): boolean {
   return validateSchema(document).valid;
 }
+
+/**
+ * Alias for validateSchema - used by AI planner
+ */
+export const validateDesignDocument = validateSchema;

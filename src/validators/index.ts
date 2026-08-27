@@ -5,6 +5,7 @@
 export {
   validateSchema,
   isValidSchema,
+  validateDesignDocument,
   type ValidationResult,
   type ValidationError,
   type ValidationWarning,
